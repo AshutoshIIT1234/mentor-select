@@ -1,0 +1,70 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --nextute-blue: #1b5a58;
+  --nextute-teal: #1b5a58;
+  --nextute-green: #2a7d7a;
+  --nextute-light: #9bc5c3;
+}
+
+body {
+  @apply bg-background text-text font-sans antialiased;
+}
+
+/* Nextute gradient text */
+.logo-text {
+  background: linear-gradient(90deg, var(--nextute-blue), var(--nextute-teal), var(--nextute-green));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+/* Nextute gradient buttons */
+.btn-nextute {
+  background: linear-gradient(135deg, var(--nextute-blue), var(--nextute-green));
+  transition: all 0.3s ease;
+}
+
+.btn-nextute:hover:not(:disabled) {
+  background: linear-gradient(135deg, var(--nextute-green), var(--nextute-light));
+}
+
+.btn-nextute:disabled {
+  background: #9CA3AF;
+  cursor: not-allowed;
+}
+
+/* Progress bar gradient */
+.progress-nextute {
+  background: linear-gradient(90deg, var(--nextute-blue), var(--nextute-teal), var(--nextute-green));
+}
+
+/* Modal header gradient */
+.header-nextute {
+  background: linear-gradient(135deg, var(--nextute-blue), var(--nextute-green));
+}
+
+/* Custom scrollbar for modal */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 8px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: #F8FAFC;
+  border-radius: 10px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #1b5a58;
+  border-radius: 10px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: #2a7d7a;
+}
